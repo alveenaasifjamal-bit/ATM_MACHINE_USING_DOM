@@ -1,0 +1,633 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+
+body{
+    background: linear-gradient(135deg,#2563eb,#1e3a8a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Login Screen */
+
+.login-screen{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+
+.login-card{
+    width: 380px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,.25);
+}
+
+/* Logo */
+
+.logo{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+/* Heading */
+
+h1{
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+/* Welcome */
+
+.welcome{
+    font-size: 20px;
+    font-weight: bold;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+/* Subtitle */
+
+.subtitle{
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* Input Group */
+
+.input-group{
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.input-group label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #374151;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.input-group input:focus{
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 10px rgba(37,99,235,.3);
+}
+
+/* Login Button */
+
+#login-btn{
+    width: 100%;
+    padding: 15px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#login-btn:hover{
+    background: #1d4ed8;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.2);
+}
+
+#login-btn:active{
+    transform: scale(.97);
+}
+
+/* Footer */
+
+.footer-text{
+    margin-top: 25px;
+    color: gray;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+
+.dashboard-screen{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.dashboard-card{
+    width: 420px;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,.2);
+    text-align: center;
+}
+
+.balance-card{
+    background:#2563eb;
+    color:white;
+    padding:20px;
+    border-radius:15px;
+    margin:30px 0;
+}
+
+.balance-card h2{
+    margin-top:10px;
+    font-size:35px;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.menu button{
+    padding:20px;
+    border:none;
+    border-radius:15px;
+    background:#f3f4f6;
+    cursor:pointer;
+    transition:.3s;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    font-size:30px;
+}
+
+.menu button span{
+    margin-top:10px;
+    font-size:16px;
+}
+
+.menu button:hover{
+    transform:translateY(-5px);
+    background:#2563eb;
+    color:white;
+}
+
+#logout-btn{
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#logout-btn:hover{
+    background:#dc2626;
+}
+
+
+.deposit-screen{
+    display:none;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.deposit-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.deposit-card h2{
+
+    margin-bottom:20px;
+
+}
+
+.deposit-card .input-group{
+
+    text-align:left;
+
+    margin-top:25px;
+
+}
+
+.deposit-card label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.deposit-card input{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:2px solid #d1d5db;
+
+    font-size:16px;
+
+}
+
+.deposit-card input:focus{
+
+    outline:none;
+
+    border-color:#2563eb;
+
+}
+
+#confirm-deposit{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    background:#22c55e;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#confirm-deposit:hover{
+
+    background:#16a34a;
+
+    transform:translateY(-3px);
+
+}
+
+#back-dashboard{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    background:#6b7280;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#back-dashboard:hover{
+
+    background:#4b5563;
+
+}
+
+
+.withdraw-screen{
+    display:none;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.withdraw-card{
+
+    width:420px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.withdraw-card h2{
+    margin-bottom:20px;
+}
+
+.withdraw-card .input-group{
+
+    margin-top:25px;
+    text-align:left;
+
+}
+
+.withdraw-card label{
+
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+.withdraw-card input{
+
+    width:100%;
+    padding:15px;
+    border:2px solid #d1d5db;
+    border-radius:10px;
+    font-size:16px;
+
+}
+
+.withdraw-card input:focus{
+
+    outline:none;
+    border-color:#2563eb;
+
+}
+
+#confirm-withdraw{
+
+    width:100%;
+    padding:15px;
+    margin-top:25px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#ef4444;
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#confirm-withdraw:hover{
+
+    background:#dc2626;
+    transform:translateY(-3px);
+
+}
+
+#withdraw-back-btn{
+
+    width:100%;
+    margin-top:15px;
+
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#6b7280;
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#withdraw-back-btn:hover{
+
+    background:#4b5563;
+
+}
+
+
+.balance-screen{
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+
+}
+
+.balance-page-card{
+
+    width:420px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.balance-page-card h2{
+
+    margin-bottom:25px;
+
+}
+
+.balance-info{
+
+    margin-top:30px;
+    text-align:left;
+
+}
+
+.balance-info p{
+
+    color:gray;
+    margin-top:15px;
+
+}
+
+.balance-info h3{
+
+    margin-top:5px;
+
+}
+
+#balance-back-btn{
+
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+
+    border:none;
+    border-radius:12px;
+
+    background:#2563eb;
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#balance-back-btn:hover{
+
+    background:#1d4ed8;
+    transform:translateY(-3px);
+
+}
+
+
+.history-screen{
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+
+}
+
+.history-card{
+
+    width:450px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+
+}
+
+.history-card h2{
+
+    text-align:center;
+    margin-bottom:25px;
+
+}
+
+#transaction-list{
+
+    max-height:300px;
+    overflow-y:auto;
+
+}
+
+.transaction-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px;
+
+    margin-bottom:12px;
+
+    border-radius:12px;
+
+    background:#f3f4f6;
+
+}
+
+.deposit{
+
+    color:#22c55e;
+    font-weight:bold;
+
+}
+
+.withdraw{
+
+    color:#ef4444;
+    font-weight:bold;
+
+}
+
+#clear-history-btn{
+
+    width:100%;
+
+    margin-top:25px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#clear-history-btn:hover{
+
+    background:#dc2626;
+
+}
+
+#history-back-btn{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#history-back-btn:hover{
+
+    background:#1d4ed8;
+
+}

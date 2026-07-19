@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern ATM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-screen">
+
+        <div class="login-card">
+
+            <div class="logo">
+                🏦
+            </div>
+
+            <h1>ATM Machine</h1>
+
+            <p class="welcome">
+                Welcome Back
+            </p>
+
+            <p class="subtitle">
+                Secure Banking Experience
+            </p>
+
+            <div class="input-group">
+
+                <label for="pin">PIN Number</label>
+
+                <input
+                    type="password"
+                    id="pin"
+                    maxlength="4"
+                    placeholder="Enter 4-digit PIN">
+
+            </div>
+
+            <button id="login-btn">
+                Login
+            </button>
+
+            <p class="footer-text">
+                Your transactions are protected with secure authentication.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- Dashboard Screen -->
+
+<div class="dashboard-screen">
+
+    <div class="dashboard-card">
+
+        <h1>🏦 ATM Machine</h1>
+
+        <p class="welcome">
+            Welcome Back 👋
+        </p>
+
+        <div class="balance-card">
+
+            <h3>Current Balance</h3>
+
+            <h2 id="balance">
+                $5000
+            </h2>
+
+        </div>
+
+        <div class="menu">
+
+            <button id="deposit-btn">
+                💰
+                <span>Deposit</span>
+            </button>
+
+            <button id="withdraw-btn">
+                💸
+                <span>Withdraw</span>
+            </button>
+
+            <button id="balance-btn">
+                📊
+                <span>Balance</span>
+            </button>
+
+            <button id="history-btn">
+                📜
+                <span>History</span>
+            </button>
+
+        </div>
+
+        <button id="logout-btn">
+            🚪 Logout
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Deposit Screen -->
+
+<div class="deposit-screen">
+
+    <div class="deposit-card">
+
+        <h1>🏦 ATM Machine</h1>
+
+        <h2>Deposit Money</h2>
+
+        <div class="balance-card">
+
+            <h3>Current Balance</h3>
+
+            <h2 id="deposit-balance">$5000</h2>
+
+        </div>
+
+        <div class="input-group">
+
+            <label for="deposit-amount">
+                Enter Amount
+            </label>
+
+            <input
+                type="number"
+                id="deposit-amount"
+                placeholder="Enter amount">
+
+        </div>
+
+        <button id="confirm-deposit">
+            ✅ Confirm Deposit
+        </button>
+
+        <button id="back-dashboard">
+            ⬅ Back
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Withdraw Screen -->
+
+<div class="withdraw-screen">
+
+    <div class="withdraw-card">
+
+        <h1>🏦 ATM Machine</h1>
+
+        <h2>Withdraw Money</h2>
+
+        <div class="balance-card">
+
+            <h3>Available Balance</h3>
+
+            <h2 id="withdraw-balance">$5000</h2>
+
+        </div>
+
+        <div class="input-group">
+
+            <label for="withdraw-amount">
+                Enter Amount
+            </label>
+
+            <input
+                type="number"
+                id="withdraw-amount"
+                placeholder="Enter amount to withdraw">
+
+        </div>
+
+        <button id="confirm-withdraw">
+            💸 Confirm Withdraw
+        </button>
+
+        <button id="withdraw-back-btn">
+            ⬅ Back
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- Balance Screen -->
+
+<div class="balance-screen">
+
+    <div class="balance-page-card">
+
+        <h1>🏦 ATM Machine</h1>
+
+        <h2>Account Balance</h2>
+
+        <div class="balance-card">
+
+            <h3>Your Available Balance</h3>
+
+            <h1 id="current-balance">
+                $5000
+            </h1>
+
+        </div>
+
+        <div class="balance-info">
+
+            <p>Account Type</p>
+            <h3>Current Account</h3>
+
+            <p>Status</p>
+            <h3>Active 🟢</h3>
+
+        </div>
+
+        <button id="balance-back-btn">
+            ⬅ Back to Dashboard
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Transaction History Screen -->
+
+<div class="history-screen">
+
+    <div class="history-card">
+
+        <h1>🏦 ATM Machine</h1>
+
+        <h2>Transaction History</h2>
+
+        <div id="transaction-list">
+
+            <p id="empty-history">
+                No transactions yet.
+            </p>
+
+        </div>
+
+        <button id="clear-history-btn">
+            🗑 Clear History
+        </button>
+
+        <button id="history-back-btn">
+            ⬅ Back to Dashboard
+        </button>
+
+    </div>
+
+</div>
+
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
